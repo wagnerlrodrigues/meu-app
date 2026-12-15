@@ -15,6 +15,11 @@ export default function Home() {
     >
       <Text>Tela Inicial</Text>
 
+      <Button
+        title="Alunos (Supabase)"
+        onPress={() => router.push("/alunos")}
+      />
+
       {/* Opção 1: Via componente Link */}
       <Link href="/sobre" style={{ color: "blue" }}>
         Ir para Sobre (via Link)
